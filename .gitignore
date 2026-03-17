@@ -1,0 +1,23 @@
+echo "# Dependencies" > .gitignore
+echo "node_modules/" >> .gitignore
+echo "*/node_modules/" >> .gitignore
+echo "" >> .gitignore
+echo "# Build outputs" >> .gitignore
+echo ".next/" >> .gitignore
+echo "*/.next/" >> .gitignore
+echo "build/" >> .gitignore
+echo "*/build/" >> .gitignore
+echo "" >> .gitignore
+echo "# Environment files" >> .gitignore
+echo ".env" >> .gitignore
+echo ".env.local" >> .gitignore
+echo ".env.production" >> .gitignore
+echo "" >> .gitignore
+echo "# OS files" >> .gitignore
+echo ".DS_Store" >> .gitignore
+echo "" >> .gitignore
+echo "# Logs" >> .gitignore
+echo "*.log" >> .gitignore
+echo "" >> .gitignore
+echo "# Truffle" >> .gitignore
+echo "blockchain/build/" >> .gitignore
